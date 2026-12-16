@@ -21,3 +21,4 @@ Les résultats montrent que la température influence la croissance bactérienne
 
 ## Licence
 Projet réalisé dans le cadre d'un travail pratique universitaire.
+![Courbes de croissance](results/courbes_croissance.png)
